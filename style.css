@@ -1,0 +1,55 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: lightslategrey;
+    padding: 30px;
+}
+
+h1{
+    text-align: center;
+    color: darkolivegreen;
+}
+
+form{
+    background-color: lightcoral;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+    box-shadow: 0 0 10px gray;
+    display: none; /* fade-in effect */
+}
+
+label{
+    display: block;
+    margin: 10px 0 5px;
+}
+
+input, select, textarea{
+    width:100%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+}
+
+input[type="radio"], input[type="checkbox"]{
+    width:auto;
+}
+
+.gender-box{
+    display:none;
+}
+
+.submit-btn{
+    text-align: center;
+    margin-top: 15px;
+}
+
+input[type="submit"]{
+    background-color: #4caf50;
+    color:white;
+    font-size: 16px;
+    padding: 10px 20px;
+    border:none;
+    border-radius: 6px;
+    cursor: pointer;
+}
